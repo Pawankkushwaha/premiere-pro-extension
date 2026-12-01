@@ -92,6 +92,18 @@ The panel inside Premiere reads that log:
 
 Working time counts Claude's calls only, not my own hand-editing in Premiere.
 
+**Overview tab, with the live job log**
+
+![Overview tab showing the connection and the latest jobs](assets/panel-overview.png)
+
+**Insights tab, docked next to my timeline in Premiere**
+
+![Insights tab open inside Premiere Pro](assets/panel-insights-in-premiere.png)
+
+**Insights tab, scrolled down: what Claude did, progress per video, tokens and health**
+
+![Insights tab showing work breakdown, video progress, tokens and health](assets/panel-insights-detail.png)
+
 ## How it works
 
 ```mermaid
